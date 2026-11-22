@@ -10,4 +10,5 @@
 2026-11-11 | MongoDB $or 전체 스캔(COLLSCAN) 원리 확인 및 15조합 검증 환경 구축 (1부) | 65분 | Node.js 첫 작성 부담과 피로로 인해 개선 조건 함수·검증 테스트 구현을 다음 세션으로 분할 | 15가지 입력 조합 중 복합 인덱스를 탈 수 있는 조건 설계와 거절 조합 검증(hasCollscan, buildSafeOrQuery 구현)
 2026-11-12 | MongoDB $or 전체 스캔 검증 및 복합 인덱스 조건 설계 완성 (2부) | 95분 | Node.js 문법(hasCollscan, try/catch) 적응과 문서 내 다중 키 스키마(id/ids/key_object) 맥락 이해 | NoSQL이 한 문서 안의 중첩 필드(ids.*) 일부만 골라 B-Tree 인덱스를 저장하고 탐색하는 내부 구조
 2026-11-13 | PostgreSQL 대용량 읽기·쓰기 동시 실행 시 락 경합 vs 자원 경합(MVCC) 검증 | 55분 | 읽기 S락·쓰기 X락으로 락 대기가 발생할 것이라는 초기 예측과 GROUP BY/UPDATE 문법 오류 | UPDATE + UPDATE(동일 행 동시 수정)와 DDL(TRUNCATE 등) 상황에서 MVCC와 락 경합 동작 검증
+2026-11-22 | 두 표 대조에서 진짜·가짜 차이 가르기 (1·2단계 실습 및 원장 결론 확인) | 180분 | 키/시각/집계 정의 3종과 WITH·FULL OUTER JOIN·COALESCE를 한 번에 다루기엔 SQL 난이도가 과함 | 테이블 2개·원인 1개씩 쪼개어 기본 SELECT/GROUP BY/JOIN부터 다시 대조 연습하기
 
